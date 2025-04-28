@@ -7,18 +7,9 @@
 
 ---
 
-## 🖼️ Как вставить скриншот
-1. Загрузите изображение в папку `/docs/images/` в репозитории.
-2. Используйте синтаксис:
-
-```markdown
-![Экран авторизации](https://raw.githubusercontent.com/anasttk/lopuxi-android/main/sign_up.jpg)
-```
-
-**Пример**:  
-![Главный экран LopuXi](/docs/images/main_screen.png)  
-*Рис. 1: Интерфейс приложения*
-
+#Экран авторизации
+![](https://raw.githubusercontent.com/anasttk/lopuxi-android/main/sign_up.jpg)]
+Остальные экранные формы пока в разработке...
 ---
 
 ## 🚀 Быстрый старт
@@ -45,13 +36,4 @@ cd ваш-репозиторий
   │   │   ├── ui/      # Экранны
   │   │   └── data/    # Репозитории
   └── build.gradle
-```
-
----
-
-## ❓ FAQ
-**Q:** Как обновить зависимости?  
-**A:** Запустите:
-```sh
-./gradlew dependencies
 ```
