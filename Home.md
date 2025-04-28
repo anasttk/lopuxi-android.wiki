@@ -12,7 +12,7 @@ Welcome to the lopuxi-android wiki!
 2. Используйте синтаксис:
 
 ```markdown
-![Экран авторизации](/docs/images/screenshot1.png)
+![Экран авторизации](sign_up.jpg)
 ```
 
 **Пример**:  
