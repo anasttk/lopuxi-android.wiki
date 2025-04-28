@@ -12,7 +12,7 @@ Welcome to the lopuxi-android wiki!
 2. Используйте синтаксис:
 
 ```markdown
-![Экран авторизации](https://raw.githubusercontent.com/yanabbb/lopuxi-android/blob/main/sign_up.jpg)
+![Экран авторизации](https://github.com/anasttk/lopuxi-android/main/sign_up.jpg?raw=true)
 ```
 
 **Пример**:  
