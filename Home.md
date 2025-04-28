@@ -1,4 +1,4 @@
-Welcome to the lopuxi-android wiki!
+Добро пожаловать в WIKI нашего приложения Lopuxi!!!
 # 🐰 LopuXi - Документация
 
 ## 📌 Обзор
